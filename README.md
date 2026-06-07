@@ -7,7 +7,7 @@
 
 <!-- SECTION A: ANIMATED HEADER -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Hey+there!+I'm+Kushal+👋;Full+Stack+Developer+💻;Building+the+Web,+One+Line+at+a+Time+🚀;Open+to+Opportunities+🌟" alt="Typing SVG" />
+  <img src="" alt="Typing SVG" />
 </div>
 
 <div align="center">
